@@ -2,7 +2,7 @@ Welcome to the Nekobook wiki!
 
 # Nekobook Design Documents
 
-[Nekobook - Live Demo!](#)
+[Nekobook - Live Demo!](https://nekobook.herokuapp.com/#/)
 * [MVP List](https://github.com/emikyu/Nekobook/wiki/0.-MVP-List)
 * [Schema](https://github.com/emikyu/Nekobook/wiki/1.-Schema)
 * [Sample State](https://github.com/emikyu/Nekobook/wiki/2.-Sample-State)
